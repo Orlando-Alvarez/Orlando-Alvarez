@@ -16,10 +16,10 @@ I am currently building a hands-on technical portfolio with AWS, Azure, Linux, D
 
 ## Featured Projects
 
-### Cloud Infrastructure Labs
+### [Cloud Infrastructure Labs](https://github.com/Orlando-Alvarez/cloud-infrastructure-labs)
 Hands-on cloud infrastructure labs covering cloud services, Linux, networking, security, monitoring, automation, and real-world architecture concepts.
 
-### App Web Dockers
+### [App Web Dockers](https://github.com/Orlando-Alvarez/app-web-dockers)
 Flask web app with Redis counter and Nginx reverse proxy, containerized with Docker.
 
 ## Technical Skills
