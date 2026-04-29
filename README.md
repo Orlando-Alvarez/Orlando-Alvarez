@@ -7,7 +7,7 @@ I am currently building a hands-on technical portfolio with AWS, Azure, Linux, D
 ## Current Focus
 
 - Cloud Infrastructure Labs
-- AWS Solutions Architect concepts
+- AWS cloud architecture and hands-on infrastructure labs
 - Linux system administration
 - Docker and containerized applications
 - Python backend development
