@@ -1,16 +1,31 @@
-## Hi there 👋
+# Orlando Alvarez Figueroa
 
-<!--
-**Orlando-Alvarez/Orlando-Alvarez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybernetics and Electronics Engineering graduate focused on Cloud Infrastructure, DevOps, and Software Engineering.
 
-Here are some ideas to get you started:
+I am currently building a hands-on technical portfolio with AWS, Azure, Linux, Docker, Python, FastAPI, Terraform, networking, and infrastructure documentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+- Cloud Infrastructure Labs
+- AWS Solutions Architect concepts
+- Linux system administration
+- Docker and containerized applications
+- Python backend development
+- Infrastructure as Code with Terraform
+- DevOps and CI/CD fundamentals
+
+## Featured Projects
+
+### Cloud Infrastructure Labs
+Hands-on cloud infrastructure labs covering cloud services, Linux, networking, security, monitoring, automation, and real-world architecture concepts.
+
+### App Web Dockers
+Flask web app with Redis counter and Nginx reverse proxy, containerized with Docker.
+
+## Technical Skills
+
+AWS · Azure · Linux · Python · Docker · Terraform · Git · GitHub · Bash · Networking · FastAPI · SQL · Nginx · Redis
+
+## Career Interests
+
+Cloud Engineer · DevOps Engineer · Software Engineer · Backend Developer · Infrastructure Engineer
