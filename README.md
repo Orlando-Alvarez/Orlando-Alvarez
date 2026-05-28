@@ -16,6 +16,9 @@ I am currently building a hands-on technical portfolio with AWS, Azure, Linux, D
 
 ## Featured Projects
 
+### [Ticket-Api](https://github.com/Orlando-Alvarez/Ticket-API)
+Backend API for a ticketing and incident management system built with Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker, pytest, and GitHub Actions. Currently in progress, with a focus on backend architecture, database migrations, automated testing, CI/CD, and deployment readiness.
+
 ### [Cloud Infrastructure Labs](https://github.com/Orlando-Alvarez/cloud-infrastructure-labs)
 Hands-on cloud infrastructure labs covering cloud services, Linux, networking, security, monitoring, automation, and real-world architecture concepts.
 
